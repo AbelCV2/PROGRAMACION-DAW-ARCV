@@ -1,17 +1,18 @@
 package Relacion_Ejercicios.Ejercicio8;
 
 public class Persona {
-    
+
     String nombre, telefono, poblacion;
     int edad;
-    
-    public Persona() {}
+
+    public Persona() {
+    }
 
     public Persona(String nombre, int edad, String telefono, String poblacion) {
-        this.nombre=nombre;
-        this.edad=edad;
-        this.telefono=telefono;
-        this.poblacion=poblacion;
+        this.nombre = nombre;
+        this.edad = edad;
+        this.telefono = telefono;
+        this.poblacion = poblacion;
     }
 
     public String getNombre() {
@@ -46,7 +47,11 @@ public class Persona {
         this.edad = edad;
     }
 
-    
+    public void mostrarDatos() {
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Edad: " + edad);
+        System.out.println("Telefono: " + telefono);
+        System.out.println("Poblacion: " + poblacion);
+    }
 
-    
 }
