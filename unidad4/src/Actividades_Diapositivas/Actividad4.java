@@ -42,7 +42,7 @@ public class Actividad4 {
 
             System.out.println();
 
-            System.out.println("La nota del alumno "+alumno+" es: "+notas[alumno]);
+            System.out.println("La nota del alumno es: "+notas[alumno]);
 
         }
 

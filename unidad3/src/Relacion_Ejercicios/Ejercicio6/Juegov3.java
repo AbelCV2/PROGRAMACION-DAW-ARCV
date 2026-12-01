@@ -4,6 +4,8 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.PrintWriter;
+import java.io.FileWriter;
+
 
 public class Juegov3 {
     private int ganadas1, ganadas2;
@@ -223,7 +225,7 @@ public class Juegov3 {
             statspartida.println(" ");
             statspartida.append("Cantidad de Empates: "+partida.getEmpate());
             statspartida.close();
-            System.out.println("===================================");
+            System.out.println("===================================");  
             System.out.println("El archivo se ha creado con exito");
         }catch(IOException e) {
             System.out.println("Error al crear el archivo "+e.getMessage());
