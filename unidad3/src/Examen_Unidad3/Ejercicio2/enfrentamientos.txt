@@ -1,0 +1,7 @@
+---FIN DEL COMBATE---
+El ganador es: Luis
+Hechizo: Rafaga de Viento
+
+Vida restante del Mago 1( Abel) fue: -20
+
+Vida restante del Mago 2( Luis) fue: -16
