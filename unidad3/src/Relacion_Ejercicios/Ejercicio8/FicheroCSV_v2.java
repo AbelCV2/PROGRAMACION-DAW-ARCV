@@ -54,7 +54,7 @@ public class FicheroCSV_v2 {
                 String nombre= datos[0].trim(); //TOMA EL PRIMERA PEDAZO (ABEL) Y LE APLICA ".TRIM"
                 // QUE SIRVE PARA RECORTAR CUALQUIER ESPACIO EN BLANCO SOBRANTE AL INICIO O FINAL DEL TEXTO
 
-                int edad= Integer.parseInt(datos[1].trim()); //LO MISMO CON EL SEGUNDO PEDAZO (21)
+                String edad= (datos[1].trim()); //LO MISMO CON EL SEGUNDO PEDAZO (21)
 
                 String telefono= datos[2].trim(); //LO MISMO CON EL TERCER PEDAZO (614757435)
                 

@@ -67,10 +67,8 @@ public class FicheroCSV {
 
                 // EXTRAEMOS LA EDAD
 
-                // Y REPETIMOS TODO EL PROCESO PARA LEER TODO LOS VALORES Y ASIGNARLOS A LOS ATRIBUTOS
-
                 int posicion2 = linea.indexOf(";");
-                p1.setEdad(Integer.parseInt(linea.substring(0, posicion2)));
+                p1.setEdad(linea.substring(0, posicion2));
 
                 // ELIMINAMOS LA EDAD DE LA LINEA
 

@@ -3,12 +3,12 @@ package Relacion_Ejercicios.Ejercicio8;
 public class Persona {
 
     String nombre, telefono, poblacion;
-    int edad;
+    String edad;
 
     public Persona() {
     }
 
-    public Persona(String nombre, int edad, String telefono, String poblacion) {
+    public Persona(String nombre, String edad, String telefono, String poblacion) {
         this.nombre = nombre;
         this.edad = edad;
         this.telefono = telefono;
@@ -39,11 +39,11 @@ public class Persona {
         this.poblacion = poblacion;
     }
 
-    public int getEdad() {
+    public String getEdad() {
         return edad;
     }
 
-    public void setEdad(int edad) {
+    public void setEdad(String edad) {
         this.edad = edad;
     }
 
