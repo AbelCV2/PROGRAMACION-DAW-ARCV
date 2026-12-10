@@ -70,4 +70,4 @@ public class Actividad3 {
 
         BuscaNumero3(practica, 5);
     }
-}
+} // TERMINADO

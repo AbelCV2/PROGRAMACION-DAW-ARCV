@@ -40,14 +40,20 @@ public class Ejercicio4 {
 
         int contador=0;
 
-        for (int i=0 ; i<loteria.length ; i++){
-            for (int j=0 ; j<usuario.length ; j++){
-                if (loteria[i]==usuario[j]) {
-                    contador++;
-                }
+        // for (int i=0 ; i<loteria.length ; i++){
+        //     for (int j=0 ; j<usuario.length ; j++){
+        //         if (loteria[i]==usuario[j]) {
+        //             contador++;
+        //         }
+        //     }
+        // }
+
+
+        for (int i=0 ; i<loteria.length ; i++) {
+            if(loteria[i]==usuario[i]) {
+                contador++;
             }
         }
-
         System.out.println();
         System.out.println("Han coincidido: "+contador+" numeros");
     }

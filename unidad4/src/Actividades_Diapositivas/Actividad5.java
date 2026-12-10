@@ -121,9 +121,10 @@ public class Actividad5 {
         // MOSTRAR LA MATRIZ CON LAS TEMPERATURAS ORGANIZADAS POR LOCALIDAD Y DIA
         
         System.out.println(localidad[0]+" "+localidad[1]+" "+localidad[2]+" "+localidad[3]);
-        for (int k=0 ; k<dias.length ; k++) {
-            System.out.println(dias[k]+" | ");
-        }
+        // for (int k=0 ; k<dias.length ; k++) {
+        //     System.out.println(dias[k]+" | ");
+        // }
+
         for (int i=0 ; i<temperaturas.length ; i++) {
             
             for (int j=0 ; j<temperaturas[i].length ; j++) {
