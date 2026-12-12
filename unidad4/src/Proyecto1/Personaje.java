@@ -7,11 +7,12 @@ public class Personaje {
     int vida;
     int ataque;
     int defensa;
-    int tipo;
+    public enum Tipo {CABALLERO, MAGO, ORCO}
+    Tipo tipo;
 
     public Personaje() {}
 
-    public Personaje(String nombre, int vida, int ataque, int defensa, int tipo) {
+    public Personaje(String nombre, int vida, int ataque, int defensa, Tipo tipo) {
         this.nombre=nombre;
         this.vida=vida;
         this.ataque=ataque;
@@ -51,13 +52,14 @@ public class Personaje {
         this.defensa = defensa;
     }
 
-    public int getTipo() {
+    public Tipo getTipo() {
         return tipo;
     }
 
-    public void setTipo(int tipo) {
+    public void setTipo(Tipo tipo) {
         this.tipo = tipo;
     }
+    
 
     public void Atacar(Personaje p) {
         p.getAtaque();
@@ -83,4 +85,6 @@ public class Personaje {
             System.out.println(p.getNombre()+" aun vive");
         }
      }
+
+    
 }
