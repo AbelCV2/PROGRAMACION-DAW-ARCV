@@ -61,30 +61,59 @@ public class Personaje {
     }
     
 
-    public void Atacar(Personaje p) {
-        p.getAtaque();
+    // public void Atacar(Personaje p) {
+    //     p.getAtaque();
 
-        Personaje p2 = new Personaje();
+    //     Personaje p2 = new Personaje();
 
-        p2.getVida();
-        p2.getDefensa();
+    //     p2.getVida();
+    //     p2.getDefensa();
 
-        p2.setVida((p2.getVida())-(p.getAtaque()-p2.getDefensa()));
+    //     p2.setVida((p2.getVida())-(p.getAtaque()-p2.getDefensa()));
 
-        if (p2.getVida()<=0) {
-            p2.setVida(0);
+    //     if (p2.getVida()<=0) {
+    //         p2.setVida(0);
+    //     }
+    // }
+
+        public void Atacar(Personaje p) {
+
+        int daño;
+
+        daño=this.ataque-p.getDefensa();
+
+        if (daño<0) {
+            daño=0;
         }
+
+        p.setVida(p.getVida()-daño);
+
+        if (p.getVida()<=0) {
+            p.setVida(0);
+        }
+
+        // AHORA SE MOSTRARAN LOS DATOS DESPUES DEL TURNO
+
+        System.out.println(this.nombre+" ataca a "+p.getNombre());
+        System.out.println("Daño causado: "+daño);
+        System.out.println("Vida restante de "+p.getNombre()+": "+p.getVida());
     }
 
-    public void EstaVivo(Personaje p) {
-        if(p.getVida()<=0) {
-            System.out.println(p.getNombre()+" está muerto");
+    public boolean EstaVivo() { // METODO BOOELANO PARA COMPROBAR SI UN PERSONAJE ESTA VIVO O NO
+        if(this.vida>0) {
+            return true;
         }
 
         else {
-            System.out.println(p.getNombre()+" aun vive");
+            return false;
         }
      }
 
-    
+    public void MostrarPersonaje() {
+        System.out.println("Nombre: " + this.nombre);
+        System.out.println("Tipo: " + this.tipo);
+        System.out.println("Vida: " + this.vida);
+        System.out.println("Ataque: " + this.ataque);
+        System.out.println("Defensa: " + this.defensa);
+    }
 }

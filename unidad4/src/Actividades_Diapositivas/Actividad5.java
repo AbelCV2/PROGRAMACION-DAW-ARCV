@@ -147,7 +147,7 @@ public class Actividad5 {
 
         //     for (int i=0 ; i<6 ; i++) {
         //         listaTemperaturas.add(temp);
-        //     }
+        //     } 
 
     
 
@@ -214,6 +214,7 @@ public class Actividad5 {
         //     }
         // }
 
+        // NO ME SALIO :P
 
         
     }

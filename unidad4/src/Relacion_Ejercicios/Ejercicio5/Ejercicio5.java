@@ -55,14 +55,26 @@ public class Ejercicio5 {
 
         //SUMA
 
-        int suma;
+        // int suma;
 
-        for(int i=0 ; i<matriz1[0].length ; i++){
-            for (int j=0 ; j<matriz2[0].length ; j++) {
-                for (int k=0 ; k<matriz3[0].length ; k++) {
-                    matriz3[0][k]=matriz1[0][i]+matriz2[0][j];
-                } 
-            }
+        // for(int i=0 ; i<matriz1[0].length ; i++){
+        //     for (int j=0 ; j<matriz2[0].length ; j++) { //ESTA MAL HECHO, AUN FALTA
+        //         for (int k=0 ; k<matriz3[0].length ; k++) {
+        //             matriz3[0][k]=matriz1[0][i]+matriz2[0][j];
+        //         } 
+        //     }
+        // }
+
+        for (int i=0 ; i<matriz3.length ; i++) {
+
+            //SUMA
+            matriz3[i][0]=matriz1[i][0]+matriz2[i][0];
+
+            // PRODUCTO
+            matriz3[i][1]=matriz1[i][1]*matriz2[i][1];
+
+            // MEDIA ENTERO
+            matriz3[i][2]=(matriz1[i][2]+matriz2[i][2])/2;
         }
 
 
